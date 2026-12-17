@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "autotrade",
+  "version": "${version}",
+  "name": "AutoTrade",
+  "description": "Tradet automatisch mit Villagern.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.autotrade.AutoTradeClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "fabric-api": "*", "java": ">=21" }
+}
